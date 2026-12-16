@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Архивы и бинарники
+*.zip
+*.tar.gz
+*.exe
+*.dll
+*.so
+*.bin
+
+# Настройки редактора
+.vscode/
+.idea/
+*.swp
+*~
+
+# Служебные файлы
+.DS_Store
+Thumbs.db
+
+# Результаты тестов
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Дампы памяти
+dump.json
